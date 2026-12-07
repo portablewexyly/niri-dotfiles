@@ -33,4 +33,4 @@ chmod +x install.sh
 *(The script will automatically back up your existing configs and create symlinks in `~/.config/`).*
 
 ## Credits
-Reworked and adapted from [Low-Spec-Niri-Dotfiles](https://github.com/okyashgajjar/Low-Spec-Niri-Dotfiles) by **okyashgajjar** — stripped dynamic theme generation (`matugen`) in favor of a static color palette, cleaned up extra scripts, and simplified the structure.
+Reworked and adapted from [Low-Spec-Niri-Dotfiles](https://github.com/okyashgajjar/Low-Spec-Niri-Dotfiles) by **okyashgajjar** — stripped dynamic theme generation (`matugen`) in favor of a static color palette, cleaned up extra scripts, and simplified the structure. Any keymaps are desribed in [Low-Spec-Niri-Dotfiles](https://github.com/okyashgajjar/Low-Spec-Niri-Dotfiles).
