@@ -213,6 +213,7 @@ spawn-at-startup "xwayland-satellite"
 
 // ---------- binds ----------
 binds {
+    Mod+Alt+R {spawn "gsr-ui-cli" "toggle";}
     Alt+Shift+L hotkey-overlay-title="Reload Waybar" { spawn "sh" "-c" "killall waybar; waybar -c ~/.config/waybar/config.jsonc -s ~/.config/waybar/style.css";}
     // === System & Overview ===
     Mod+O repeat=false { toggle-overview; }
@@ -411,7 +412,7 @@ binds {
 
     // === Display Profiles ===
     Mod+P hotkey-overlay-title="Cycle Display Profile" {
-        spawn "rice-display";
+       spawn "rice-display";
     }
 
     // === System Controls ===
