@@ -1,0 +1,14 @@
+font=JetBrains Mono NerdFont
+background-color=#141619
+text-color=#e6e8eb
+border-color=#d0d7df
+border-size=2
+border-radius=0
+padding=12
+margin=14
+default-timeout=6000
+icon-location=left
+max-visible=4
+
+[mode=dnd]
+invisible=1

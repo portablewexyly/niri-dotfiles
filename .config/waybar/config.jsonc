@@ -1,0 +1,71 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36,
+    "spacing": 0,
+    "margin-top": 2,
+    "margin-left": 0,
+    "margin-right": 0,
+
+    "modules-left": [
+        "niri/workspaces",
+        "custom/govno",
+        "clock"
+    ],
+    "modules-center": [
+    ],
+    "modules-right": [
+        "custom/launcher",
+        "custom/govno",
+        "pulseaudio",
+        "memory",
+        "custom/power"
+    ],
+
+    "custom/launcher": {
+        "format": "<span size='18000' rise='-1500'></span>",
+        "on-click": "fuzzel",
+        "tooltip": false
+    },
+
+    "custom/govno" : {
+      "format": "|",
+      "tooltip": false
+    },
+
+    "memory": {
+        "format": " {percentage}%",
+        "interval": 3
+    },
+
+    // ── Workspaces (niri) ────────────────────
+    "niri/workspaces": {
+        "format": "{index}",
+        "cursor": false,
+        "on-click": "activate"
+    },
+
+    // ── Clock ────────────────────────────────
+    "clock": {
+        "format": "{:%a, %d %b - %H:%M}",
+        "tooltip": false
+    },
+
+    // ── PulseAudio ───────────────────────────
+    "pulseaudio": {
+        "format": "{volume}%",
+        "format-muted": "muted",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+        "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%+",
+        "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%-",
+        "tooltip": true
+    },
+    "custom/power": {
+        "format": "󰤄",
+        "tooltip": false,
+        "on-click": "wlogout"
+    }
+}
