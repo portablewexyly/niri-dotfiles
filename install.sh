@@ -6,8 +6,6 @@ BACKUP_DIR="$HOME/.config/backup_niri_$(date +%Y%m%d_%H%M%S)"
 STATE_FILE="$HOME/.config/.niri_dotfiles_last_backup"
 CONFIGS=("niri" "waybar" "mako" "fuzzel" "ghostty" "wlogout")
 
-sed -i "s|/home/pbwexyly|$HOME|g" "$DOTFILES_DIR/.config/niri/config.kdl"
-
 mkdir -p "$HOME/.config"
 BACKED_UP=false
 
