@@ -1,6 +1,6 @@
-# Minimal Niri Dotfiles
+# Monochrome Niri Dotfiles
 
-Lightweight and minimal desktop configuration built around the **Niri** Wayland compositor (configured on NixOS, fully compatible with any Linux distribution).
+Lightweight desktop configuration built around the **Niri** Wayland compositor (configured on NixOS, fully compatible with any Linux distribution).
 
 ## Stack
 * **WM:** Niri
