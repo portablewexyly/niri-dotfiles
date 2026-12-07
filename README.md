@@ -10,16 +10,17 @@ Lightweight desktop configuration built around the **Niri** Wayland compositor (
 * **Terminal:** Ghostty
 * **Power Menu:** wlogout
 * **Wallpaper:** swaybg
+* **Explorer:** Nautilus
 
 ## Installation
 
 ### 1. Install Dependencies
 Make sure the following packages and **JetBrainsMono Nerd Font** are installed on your system:
-* `niri`, `waybar`, `mako`, `fuzzel`, `ghostty`, `swaybg`, `wlogout`, `wl-clipboard`, `cliphist`, `wireplumber`
+* `niri`, `waybar`, `mako`, `fuzzel`, `ghostty`, `swaybg`, `wlogout`, `wl-clipboard`, `cliphist`, `wireplumber`, `nautilus`
 
 * **Arch Linux:**
   ```bash
-  sudo pacman -S niri waybar mako fuzzel ghostty swaybg wlogout wl-clipboard cliphist wireplumber ttf-jetbrains-mono-nerd
+  sudo pacman -S niri waybar mako fuzzel ghostty swaybg wlogout wl-clipboard cliphist wireplumber ttf-jetbrains-mono-nerd nautilus
   ```
 * **NixOS:** add the listed packages to `environment.systemPackages`.
 
