@@ -16,7 +16,7 @@ Lightweight desktop configuration built around the **Niri** Wayland compositor (
 
 ### 1. Install Dependencies
 Make sure the following packages and **JetBrainsMono Nerd Font** are installed on your system:
-* `niri`, `waybar`, `mako`, `fuzzel`, `ghostty`, `swaybg`, `wlogout`, `wl-clipboard`, `cliphist`, `wireplumber`, `nautilus`. (Ghostty and nautilus are optional. But if you have thunar and foot as example then you have need to change config.
+* `niri`, `waybar`, `mako`, `fuzzel`, `ghostty`, `swaybg`, `wlogout`, `wl-clipboard`, `cliphist`, `wireplumber`, `nautilus`. (Ghostty and nautilus are optional. But if you have thunar and foot as example then you have need to change config.)
 
 * **Arch Linux:**
   ```bash
