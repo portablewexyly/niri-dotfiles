@@ -20,9 +20,13 @@ Make sure the following packages and **JetBrainsMono Nerd Font** are installed o
 
 * **Arch Linux:**
   ```bash
-  sudo pacman -S niri waybar mako fuzzel ghostty swaybg wlogout wl-clipboard cliphist wireplumber ttf-jetbrains-mono-nerd nautilus
+  sudo pacman -S niri waybar mako fuzzel swaybg wlogout wl-clipboard cliphist wireplumber ttf-jetbrains-mono-nerd
   ```
 * **NixOS:** add the listed packages to `environment.systemPackages`.
+* **Optinonal:**
+  ```bash
+  sudo pacman -S ghostty thunar
+  ```
 
 ### 2. Apply Configs
 ```bash
