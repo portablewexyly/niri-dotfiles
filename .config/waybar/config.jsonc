@@ -23,7 +23,7 @@
     ],
 
     "custom/launcher": {
-        "format": "<span size='18000' rise='-1500'></span>",
+        "format": "<span size='18000' rise='-1500'>󰙵</span>",
         "on-click": "fuzzel",
         "tooltip": false
     },
