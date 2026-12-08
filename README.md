@@ -43,7 +43,7 @@ chmod +x install.sh
 | Keybind | Action |
 | :--- | :--- |
 | `Mod+Return` / `Mod+T` | Terminal (ghostty / any other) |
-| `Mod+E` | File Manager (thunar) |
+| `Mod+E` | File Manager (nautilus / any other) |
 | `Mod+Space` | App Launcher (fuzzel) |
 | `Mod+O` / `Mod+Tab` | Toggle Overview |
 | `Mod+Shift+Slash` | Show Hotkey Overlay |
